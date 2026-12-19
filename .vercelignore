@@ -1,0 +1,32 @@
+# Development and local files
+.env
+.env.*
+!.env.example
+
+# Local database files (never deploy)
+server/data/
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# Test files (not needed in production)
+test/
+scratch/
+
+# Documentation (large, not needed at runtime)
+docs/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+*.log
+
+# Redundant node_modules (Vercel installs its own)
+node_modules/
+client/node_modules/
+
+# Build artifacts (Vercel builds fresh)
+client/dist/

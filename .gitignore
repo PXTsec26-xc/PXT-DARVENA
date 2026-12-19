@@ -1,0 +1,56 @@
+# Dependencies
+node_modules/
+client/node_modules/
+
+# Production builds
+dist/
+client/dist/
+
+# Environment and Secret Files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env*.local
+.env*
+
+# Exception for safe example file
+!.env.example
+
+# Vercel local linkage
+.vercel
+
+# Local Database Files & Backups
+server/data/*.db
+server/data/*.db-shm
+server/data/*.db-wal
+server/data/backups/
+backups/
+*.sqlite
+*.sqlite3
+
+# Private Keys & Certificates
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+
+# Logs and Caches
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+logs/
+*.log
+.eslintcache
+
+# Scratch and Temporary Files
+scratch/
+*.bak
+*.backup
+
+# OS Generated Files
+.DS_Store
+Thumbs.db
