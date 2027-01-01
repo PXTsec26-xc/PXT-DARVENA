@@ -26,7 +26,6 @@ const allowedOrigins = process.env.ALLOWED_ORIGINS
   ? process.env.ALLOWED_ORIGINS.split(',').map(s => s.trim())
   : [
       'https://pxt-darvena.vercel.app',
-      'https://pxtdarvena.vercel.app',
       'https://xelovo.vercel.app',
       'http://localhost:3000',
       'http://localhost:5000',

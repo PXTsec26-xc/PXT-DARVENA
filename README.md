@@ -6,7 +6,7 @@
     <strong>PhantomXTrace (PXT)</strong> · <code>PXT sec26</code> · Provided by Elliot PXT
   </p>
   <p>
-    <a href="https://pxtdarvena.vercel.app"><strong>Live Production Website</strong></a> ·
+    <a href="https://pxt-darvena.vercel.app/"><strong>Live Production Website</strong></a> ·
     <a href="https://github.com/PXTsec26-xc/PXT-DARVENA"><strong>GitHub Repository</strong></a> ·
     <a href="SECURITY.md"><strong>Security Policy</strong></a> ·
     <a href="CONTRIBUTING.md"><strong>Contributing</strong></a>
@@ -21,7 +21,7 @@
 
 Every analytical workflow in PXT DARVENA separates verified network telemetry, deterministic local heuristics, and unconfigured external intelligence feeds transparently—never fabricating open ports, breach hits, or synthetic vulnerability scores.
 
-- **Live Website:** [https://pxtdarvena.vercel.app](https://pxtdarvena.vercel.app)
+- **Live Website:** [https://pxt-darvena.vercel.app/](https://pxt-darvena.vercel.app/)
 - **GitHub Maintainer:** [@PXTsec26-xc](https://github.com/PXTsec26-xc)
 
 ---
@@ -166,7 +166,7 @@ Copy `.env.example` into a Git-ignored `.env` file (never commit `.env*` files):
 | `OWNER_BOOTSTRAP_SECRET` | Required for initial owner setup | Guard secret for one-time `POST /api/auth/bootstrap-owner` |
 | `TURSO_DATABASE_URL` | **Required on Vercel** | Remote libSQL connection URI (`libsql://your-database.turso.io`); leave blank in dev for local SQLite |
 | `TURSO_AUTH_TOKEN` | **Required with remote Turso** | Turso read/write authentication token |
-| `ALLOWED_ORIGINS` | Optional | Comma-separated CORS origin allowlist (`https://pxtdarvena.vercel.app`) |
+| `ALLOWED_ORIGINS` | Optional | Comma-separated CORS origin allowlist (`https://pxt-darvena.vercel.app`) |
 | `VIRUSTOTAL_API_KEY`, `SHODAN_API_KEY`, `ABUSEIPDB_API_KEY`, `HIBP_API_KEY` | Optional | Enables optional external enrichment; unconfigured feeds report `UNAVAILABLE` honestly |
 
 ### Run Locally & Verify
@@ -212,4 +212,4 @@ npm test
 - **License:** Distributed under the **ISC License** — see [`LICENSE`](LICENSE) and [`package.json`](package.json).
 - **Organization / Brand:** PhantomXTrace (PXT) — **PXT DARVENA** (`PXT sec26`, Provided by Elliot PXT)
 - **GitHub Profile:** [https://github.com/PXTsec26-xc](https://github.com/PXTsec26-xc)
-- **Live Website:** [https://pxtdarvena.vercel.app](https://pxtdarvena.vercel.app)
+- **Live Website:** [https://pxt-darvena.vercel.app/](https://pxt-darvena.vercel.app/)
