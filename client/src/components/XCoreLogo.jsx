@@ -16,13 +16,13 @@ export default function XCoreLogo({ size = 36, onClick }) {
         justifyContent: 'center',
         position: 'relative'
       }}
-      title="PXTDARVENA 3D Shield Security Mark"
+      title="PXTDARVENA Official Security Emblem"
     >
       <picture style={{ display: 'inline-flex', width: size, height: size }}>
         <source srcSet="/pxtdarvena-logo-256.webp" type="image/webp" />
         <img
           src="/pxtdarvena-logo-192.png"
-          alt="PXTDARVENA Logo"
+          alt="PXTDARVENA Official Emblem"
           width={size}
           height={size}
           loading="eager"
@@ -30,15 +30,14 @@ export default function XCoreLogo({ size = 36, onClick }) {
           style={{
             width: size,
             height: size,
-            objectFit: 'cover',
+            objectFit: 'contain',
             borderRadius: '50%',
             display: 'block',
-            border: '1px solid rgba(249, 115, 22, 0.35)',
             transition: 'transform 0.25s ease, filter 0.25s ease',
-            transform: isHovered ? 'scale(1.08)' : 'scale(1)',
+            transform: isHovered ? 'scale(1.06)' : 'scale(1)',
             filter: isHovered
-              ? 'drop-shadow(0 0 14px rgba(249, 115, 22, 0.72)) drop-shadow(0 0 8px rgba(6, 182, 212, 0.45))'
-              : 'drop-shadow(0 0 6px rgba(249, 115, 22, 0.42))'
+              ? 'drop-shadow(0 0 14px rgba(239, 68, 68, 0.65)) drop-shadow(0 0 8px rgba(6, 182, 212, 0.42))'
+              : 'drop-shadow(0 0 8px rgba(239, 68, 68, 0.38))'
           }}
         />
       </picture>

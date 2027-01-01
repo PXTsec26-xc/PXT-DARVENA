@@ -1920,6 +1920,27 @@ async function main() {
       assert.strictEqual(expJson.attribution, 'PXT sec26 · Provided by Elliot PXT');
       assert.match(expJson.integritySha256, /^[a-f0-9]{64}$/);
     });
+
+    await runAsyncTest('Official 118-service catalogue JSON, PDF asset, and logos serve cleanly over HTTP', async () => {
+      const cataloguePath = path.join(__dirname, '..', 'client', 'src', 'data', 'serviceCatalogue.json');
+      const catalogue = JSON.parse(fs.readFileSync(cataloguePath, 'utf8'));
+      assert.strictEqual(catalogue.categories.length, 8);
+      const numbers = catalogue.categories.flatMap(c => c.services.map(s => s.number));
+      assert.strictEqual(numbers.length, 118);
+      assert.deepStrictEqual(numbers, Array.from({ length: 118 }, (_, i) => i + 1));
+
+      const pdfRes = await fetch(`${baseUrl}/documents/PXTDARVENA_Official_Cybersecurity_Service_Catalogue_2027.pdf`);
+      assert.strictEqual(pdfRes.status, 200);
+      assert.ok((pdfRes.headers.get('content-type') || '').includes('application/pdf'));
+      assert.ok((pdfRes.headers.get('content-security-policy') || '').includes("object-src 'self'"));
+      const pdfBytes = Buffer.from(await pdfRes.arrayBuffer());
+      assert.strictEqual(pdfBytes.subarray(0, 5).toString('utf8'), '%PDF-');
+
+      for (const assetPath of ['/pxtdarvena-logo.png', '/pxtdarvena-logo.webp', '/pxtdarvena-logo-192.png', '/pxtdarvena-logo-256.webp', '/favicon-64.png', '/favicon.ico']) {
+        const assetRes = await fetch(`${baseUrl}${assetPath}`);
+        assert.strictEqual(assetRes.status, 200, `Expected 200 for ${assetPath}`);
+      }
+    });
   } finally {
     server.close();
     for (const em of createdTestEmails) {

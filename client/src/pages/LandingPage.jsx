@@ -2,6 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight, FileText, ShieldCheck, Search, Eye, Shield } from 'lucide-react';
 import ShieldVisual from '../components/ShieldVisual';
+import OfficialCatalogueSection from '../components/OfficialCatalogueSection';
 
 export default function LandingPage() {
   const heroStats = [
@@ -482,6 +483,9 @@ export default function LandingPage() {
           </div>
         </div>
       </section>
+
+      {/* F. OFFICIAL SERVICES & CAPABILITIES + DOWNLOADABLE 2027 CATALOGUE */}
+      <OfficialCatalogueSection />
     </div>
   );
 }

@@ -46,6 +46,17 @@
         { "key": "Cross-Origin-Resource-Policy", "value": "same-origin" },
         { "key": "Strict-Transport-Security", "value": "max-age=31536000; includeSubDomains" }
       ]
+    },
+    {
+      "source": "/documents/(.*)",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=3600" },
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; object-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; base-uri 'none'; frame-ancestors 'self'"
+        },
+        { "key": "X-Frame-Options", "value": "SAMEORIGIN" }
+      ]
     }
   ],
   "env": {

@@ -146,26 +146,26 @@ export default function Navbar({ user, onLogout }) {
         }
       `}</style>
 
-      {/* LEFT: PXTDARVENA 3D SHIELD LOGO & WORDMARK */}
+      {/* LEFT: PXTDARVENA OFFICIAL EMBLEM & WORDMARK */}
       <div style={{ display: 'flex', alignItems: 'center', flexShrink: 0, minWidth: 0 }}>
-        <Link to="/" style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', textDecoration: 'none' }}>
-          <picture style={{ display: 'inline-flex', width: '30px', height: '30px', flexShrink: 0 }}>
+        <Link to="/" style={{ display: 'flex', alignItems: 'center', gap: '0.55rem', textDecoration: 'none' }}>
+          <picture style={{ display: 'inline-flex', width: 'clamp(30px, 2.8vw, 36px)', height: 'clamp(30px, 2.8vw, 36px)', flexShrink: 0 }}>
             <source srcSet="/pxtdarvena-logo-256.webp" type="image/webp" />
             <img
               src="/pxtdarvena-logo-192.png"
               alt=""
               aria-hidden="true"
-              width={30}
-              height={30}
+              width={36}
+              height={36}
               loading="eager"
               decoding="async"
               style={{
-                width: '30px',
-                height: '30px',
+                width: '100%',
+                height: '100%',
                 borderRadius: '50%',
-                objectFit: 'cover',
+                objectFit: 'contain',
                 display: 'block',
-                filter: 'drop-shadow(0 0 8px rgba(249, 115, 22, 0.45))'
+                filter: 'drop-shadow(0 0 10px rgba(239, 68, 68, 0.42)) drop-shadow(0 0 5px rgba(6, 182, 212, 0.25))'
               }}
             />
           </picture>

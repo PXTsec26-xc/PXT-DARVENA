@@ -17,7 +17,26 @@ export default function Footer() {
     >
       <div style={{ maxWidth: '1380px', margin: '0 auto', display: 'flex', justifyContent: 'space-between', flexWrap: 'wrap', gap: '2rem' }}>
         <div style={{ maxWidth: '340px' }}>
-          <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', marginBottom: '0.75rem' }}>
+          <div style={{ display: 'flex', alignItems: 'center', gap: '0.6rem', marginBottom: '0.75rem' }}>
+            <picture style={{ display: 'inline-flex', width: '34px', height: '34px', flexShrink: 0 }}>
+              <source srcSet="/pxtdarvena-logo-256.webp" type="image/webp" />
+              <img
+                src="/pxtdarvena-logo-192.png"
+                alt="PXTDARVENA Official Emblem"
+                width={34}
+                height={34}
+                loading="lazy"
+                decoding="async"
+                style={{
+                  width: '34px',
+                  height: '34px',
+                  borderRadius: '50%',
+                  objectFit: 'contain',
+                  display: 'block',
+                  filter: 'drop-shadow(0 0 8px rgba(239, 68, 68, 0.35))'
+                }}
+              />
+            </picture>
             <span
               style={{
                 fontSize: '1.15rem',

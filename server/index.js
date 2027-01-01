@@ -100,8 +100,14 @@ const CSP_POLICY = [
 ].join('; ');
 
 app.use((req, res, next) => {
-  res.setHeader('Content-Security-Policy', CSP_POLICY);
-  res.setHeader('X-Frame-Options', 'DENY');
+  const isDocumentRoute = (req.path || '').startsWith('/documents/');
+  res.setHeader(
+    'Content-Security-Policy',
+    isDocumentRoute
+      ? "default-src 'self'; object-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; base-uri 'none'; frame-ancestors 'self'"
+      : CSP_POLICY
+  );
+  res.setHeader('X-Frame-Options', isDocumentRoute ? 'SAMEORIGIN' : 'DENY');
   res.setHeader('X-Content-Type-Options', 'nosniff');
   res.setHeader('Referrer-Policy', 'strict-origin-when-cross-origin');
   res.setHeader('X-XSS-Protection', '1; mode=block');

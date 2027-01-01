@@ -1,0 +1,461 @@
+{
+  "meta": {
+    "organization": "PXTDARVENA",
+    "founder": "PXT SEC26 | ELLIOT",
+    "founderRole": "Founder & Executive Director",
+    "founderSubtitle": "Independent Cybersecurity Researcher and Website Developer.",
+    "project": "XTRACY",
+    "mission": "Building a Safer Digital Future.",
+    "tagline": "Protect Your Identity. Secure Your Digital Life.",
+    "motto": "PXTDARVENA — THINK BEYOND TECHNOLOGY.",
+    "website": "https://pxtdarvena.vercel.app",
+    "edition": "2027",
+    "pdfFilename": "PXTDARVENA_Official_Cybersecurity_Service_Catalogue_2027.pdf",
+    "pdfPublicPath": "/documents/PXTDARVENA_Official_Cybersecurity_Service_Catalogue_2027.pdf"
+  },
+  "overview": {
+    "summary": "PXTDARVENA is an independent cybersecurity and digital protection initiative focused on helping individuals and organisations improve their digital safety.",
+    "workAreas": [
+      "Cybersecurity awareness.",
+      "Mobile and account security guidance.",
+      "Digital privacy education.",
+      "Website development.",
+      "Basic website security configuration.",
+      "Responsible OSINT research.",
+      "Cybercrime victim guidance.",
+      "Digital evidence organisation.",
+      "Practical cybersecurity tools."
+    ]
+  },
+  "philosophy": {
+    "headline": "Transparent, Ethical & Scope-Defined Digital Protection",
+    "description": "PXTDARVENA clearly distinguishes guidance and education, configuration assistance, lawful public-information research, and structured technical assessments. Every engagement operates strictly within written client authorisation, documented technical boundaries, and realistic security expectations—never claiming guaranteed malware detection, covert intrusion, or formal forensic certification."
+  },
+  "founderProfile": {
+    "name": "PXT SEC26 | ELLIOT",
+    "title": "Founder & Executive Director",
+    "roleDescription": "Independent Cybersecurity Researcher and Website Developer.",
+    "areasOfWork": [
+      "Cybersecurity awareness and education.",
+      "Mobile and account security guidance.",
+      "Website development and frontend implementation.",
+      "Basic website security reviews.",
+      "Ethical OSINT and public information research.",
+      "Digital privacy and digital footprint awareness.",
+      "Digital evidence organisation.",
+      "Cybersecurity research and documentation.",
+      "Technology project development."
+    ],
+    "goalStatement": "PXTDARVENA aims to make cybersecurity understandable and accessible while developing practical technology solutions for everyday users and small organisations."
+  },
+  "websiteDevelopment": {
+    "summary": "Modern, responsive website design, frontend engineering, and foundational security configuration provided by PXT SEC26 | Elliot within clearly documented deliverables.",
+    "scopeNotice": "Each website development project requires an agreed scope, timeline, deliverables and price confirmed in writing before work begins.",
+    "capabilities": [
+      {
+        "title": "Responsive website development",
+        "detail": "Layouts engineered for desktop, tablet, and mobile viewports."
+      },
+      {
+        "title": "Organisation and business websites",
+        "detail": "Structured informational sites presenting services, teams, and contact channels."
+      },
+      {
+        "title": "Portfolio websites",
+        "detail": "Clean personal and project showcases tailored to the creator's identity."
+      },
+      {
+        "title": "Landing pages",
+        "detail": "Focused single-page presentations with clear calls to action."
+      },
+      {
+        "title": "Website redesign",
+        "detail": "Refreshing existing site structure, typography, and usability while preserving content."
+      },
+      {
+        "title": "Frontend development",
+        "detail": "Component-based client interfaces using modern HTML, CSS, JavaScript, and React."
+      },
+      {
+        "title": "Interactive dashboards",
+        "detail": "Custom client-facing views, filters, status cards, and data workflows."
+      },
+      {
+        "title": "Contact and enquiry forms",
+        "detail": "Validated user enquiry forms with clear feedback and anti-spam hygiene."
+      },
+      {
+        "title": "Website deployment",
+        "detail": "Production hosting configuration, build checks, and HTTPS setup."
+      },
+      {
+        "title": "Basic SEO configuration",
+        "detail": "Semantic headings, meta tags, Open Graph tags, robots.txt, and sitemap setup."
+      },
+      {
+        "title": "Website performance improvements",
+        "detail": "Asset compression, image sizing, bundle hygiene, and caching improvements."
+      },
+      {
+        "title": "Basic website security configuration",
+        "detail": "Foundational HTTP security headers, form input checks, and dependency hygiene."
+      },
+      {
+        "title": "Website maintenance within an agreed scope",
+        "detail": "Scheduled content updates, routine bug fixes, and health monitoring as agreed."
+      }
+    ]
+  },
+  "categories": [
+    {
+      "categoryNumber": 1,
+      "name": "Mobile Security Services",
+      "shortLabel": "Mobile Security",
+      "services": [
+        { "number": 1, "name": "iPhone Security Audit", "type": "Technical Assessment", "description": "Structured client-authorised review of iOS privacy settings, Apple ID protections, device locks, and permission configuration with written recommendations; does not constitute advanced malware forensics." },
+        { "number": 2, "name": "Android Security Audit", "type": "Technical Assessment", "description": "Structured client-authorised inspection of Android security posture, installed app permissions, Play Protect status, and system update state with practical remediation steps." },
+        { "number": 3, "name": "WhatsApp Security Audit", "type": "Technical Assessment", "description": "Guided review of linked devices, two-step verification PIN setup, chat backup encryption status, and privacy controls to reduce takeover risk." },
+        { "number": 4, "name": "Instagram Account Security Review", "type": "Technical Assessment", "description": "Review of active login sessions, two-factor authentication settings, connected apps, and recovery details to strengthen account protection." },
+        { "number": 5, "name": "Facebook Account Security Review", "type": "Technical Assessment", "description": "Assessment of authorised logins, third-party app integrations, login alerts, and security recovery settings with tailored hardening advice." },
+        { "number": 6, "name": "Telegram Security Configuration", "type": "Configuration Assistance", "description": "Step-by-step client-operated setup of Telegram passcode lock, two-step verification password, active session cleanup, and phone visibility limits." },
+        { "number": 7, "name": "Google Account Security Review", "type": "Technical Assessment", "description": "Review of Google Security Checkup status, recovery phone/email, third-party access tokens, and sign-in protection settings." },
+        { "number": 8, "name": "Apple Account Security Guidance", "type": "Guidance & Education", "description": "Educational guidance on safeguarding an Apple Account, trusted phone numbers, recovery contacts, and authorised device lists." },
+        { "number": 9, "name": "Mobile Application Permission Audit", "type": "Technical Assessment", "description": "Inspection of camera, microphone, location, contacts, and storage permissions granted to installed mobile apps with least-privilege recommendations." },
+        { "number": 10, "name": "Mobile Privacy Configuration", "type": "Configuration Assistance", "description": "Hands-on assistance adjusting OS telemetry, lock-screen notifications, ad tracking limits, and location-sharing controls with client approval." },
+        { "number": 11, "name": "Screen Lock and Biometric Security Setup", "type": "Configuration Assistance", "description": "Guided setup of strong device passcodes, biometric lock boundaries, auto-lock timeouts, and SIM/lock-screen protections." },
+        { "number": 12, "name": "Two-Factor Authentication Configuration", "type": "Configuration Assistance", "description": "Assistance enabling authenticator-app or hardware-backed 2FA across supported mobile and account services with backup code safekeeping guidance." },
+        { "number": 13, "name": "Google Play Protect Review", "type": "Technical Assessment", "description": "Verification that Google Play Protect scanning is active, sideloading permissions are restricted, and Play system updates are reviewed." },
+        { "number": 14, "name": "Apple Safety Check Guidance", "type": "Guidance & Education", "description": "Clear walkthrough explaining how clients can use Apple's built-in Safety Check tool to review shared access and emergency resets themselves." },
+        { "number": 15, "name": "Mobile Security Awareness Consultation", "type": "Guidance & Education", "description": "One-on-one consultation covering mobile phishing, malicious links, safe app installation habits, and everyday smartphone hygiene." },
+        { "number": 16, "name": "New Smartphone Security Setup", "type": "Configuration Assistance", "description": "Guided baseline configuration for newly purchased smartphones covering lock security, account sign-in, encrypted backups, and privacy defaults." },
+        { "number": 17, "name": "Mobile Application Safety Assessment", "type": "Technical Assessment", "description": "Review of requested mobile apps for permission scope, publisher identity, public store indicators, and configuration hygiene; not binary reverse engineering." },
+        { "number": 18, "name": "Mobile Security Recommendations", "type": "Guidance & Education", "description": "Prioritised written action plan summarising practical mobile hardening controls tailored to the client's device ecosystem." }
+      ]
+    },
+    {
+      "categoryNumber": 2,
+      "name": "Cybersecurity Awareness and Education",
+      "shortLabel": "Awareness & Education",
+      "services": [
+        { "number": 19, "name": "Cybersecurity Fundamentals Education", "type": "Guidance & Education", "description": "Foundational education on digital threats, authentication hygiene, software updates, and everyday risk reduction in plain language." },
+        { "number": 20, "name": "Ethical Hacking Awareness", "type": "Guidance & Education", "description": "Conceptual overview of defensive cybersecurity, authorised testing ethics, responsible disclosure, and legal boundaries." },
+        { "number": 21, "name": "Phishing Awareness Training", "type": "Guidance & Education", "description": "Practical instruction on spotting deceptive sender domains, urgent pretexts, lookalike links, and credential harvesting pages." },
+        { "number": 22, "name": "Social Engineering Awareness", "type": "Guidance & Education", "description": "Guidance on recognising manipulation tactics across calls, messages, impersonation attempts, and urgency scams." },
+        { "number": 23, "name": "Password Security Education", "type": "Guidance & Education", "description": "Training on creating unique high-entropy passphrases, avoiding credential reuse, and adopting password managers safely." },
+        { "number": 24, "name": "OTP Fraud Prevention Guidance", "type": "Guidance & Education", "description": "Awareness guidance explaining how one-time passcode social engineering works and how to prevent unauthorised account verification." },
+        { "number": 25, "name": "UPI Scam Awareness", "type": "Guidance & Education", "description": "Practical education on common UPI collect-request tricks, fake support scams, screen-sharing lures, and safe payment verification." },
+        { "number": 26, "name": "QR Code Scam Awareness", "type": "Guidance & Education", "description": "Awareness session explaining payment vs receive QR misuse, tampered physical stickers, and malicious URL QR redirects." },
+        { "number": 27, "name": "Email Security Education", "type": "Guidance & Education", "description": "Training on reading email headers cautiously, verifying attachments, avoiding spoofing traps, and securing inbox recovery." },
+        { "number": 28, "name": "Safe Internet Browsing Guidance", "type": "Guidance & Education", "description": "Everyday guidance on HTTPS verification, cautious download habits, avoiding rogue extensions, and safer web navigation." },
+        { "number": 29, "name": "Social Media Safety Education", "type": "Guidance & Education", "description": "Educational guidance on safer posting habits, impersonation checks, DM scam filtering, and privacy-first profile settings." },
+        { "number": 30, "name": "Online Shopping Scam Awareness", "type": "Guidance & Education", "description": "Awareness on identifying counterfeit storefronts, unrealistic discount lures, unverified payment pages, and fake delivery alerts." },
+        { "number": 31, "name": "Fake Job Scam Awareness", "type": "Guidance & Education", "description": "Guidance on recognising upfront-fee recruitment scams, impersonated HR emails, task scams, and identity-harvesting forms." },
+        { "number": 32, "name": "Digital Identity Protection Guidance", "type": "Guidance & Education", "description": "Actionable education on safeguarding personal documents, phone numbers, primary accounts, and public identity details online." },
+        { "number": 33, "name": "Family Digital Safety Sessions", "type": "Guidance & Education", "description": "Interactive awareness session tailored for households covering shared devices, scam prevention, and safe online habits for family members." },
+        { "number": 34, "name": "Student Cybersecurity Awareness", "type": "Guidance & Education", "description": "Practical digital safety guidance for school and college students addressing campus Wi-Fi, social accounts, and scholarship/job scams." },
+        { "number": 35, "name": "Online Banking Safety Education", "type": "Guidance & Education", "description": "Educational guidance on verifying official banking channels, securing alerts, avoiding remote-access fraud apps, and safe login habits." },
+        { "number": 36, "name": "Personal Cybersecurity Consultation", "type": "Guidance & Education", "description": "Individual consultation to discuss current security concerns, receive plain-language answers, and build a practical personal safety plan." }
+      ]
+    },
+    {
+      "categoryNumber": 3,
+      "name": "Digital Privacy and Digital Footprint",
+      "shortLabel": "Digital Privacy",
+      "services": [
+        { "number": 37, "name": "Personal Digital Footprint Assessment", "type": "Public-Info Research", "description": "Lawful review of publicly accessible search listings, profiles, and metadata to show what information about the client appears online." },
+        { "number": 38, "name": "Public Information Exposure Review", "type": "Public-Info Research", "description": "Assessment of publicly reachable contact details, documents, or listings across open web sources with exposure reduction recommendations." },
+        { "number": 39, "name": "Social Media Privacy Assessment", "type": "Technical Assessment", "description": "Review of public audience settings, tagging permissions, search discoverability, and profile metadata across client social accounts." },
+        { "number": 40, "name": "Public Username Exposure Research", "type": "Public-Info Research", "description": "Publicly accessible OSINT check identifying where a client-supplied username appears openly online to evaluate linkage risk." },
+        { "number": 41, "name": "Search Engine Exposure Review", "type": "Public-Info Research", "description": "Review of publicly indexed pages mentioning the client's name or brand alongside guidance on lawful search removal request options." },
+        { "number": 42, "name": "Personal Account Privacy Recommendations", "type": "Guidance & Education", "description": "Written recommendations covering data-sharing opt-outs, visibility restrictions, and privacy-preserving defaults." },
+        { "number": 43, "name": "Email Exposure Awareness", "type": "Public-Info Research", "description": "Check of publicly disclosed breach-notification indicators and open exposure patterns for a client's email address with safety guidance." },
+        { "number": 44, "name": "Online Profile Security Review", "type": "Technical Assessment", "description": "Combined assessment of visibility, impersonation resistance, and login hardening settings on key public-facing online profiles." },
+        { "number": 45, "name": "Digital Reputation Protection Guidance", "type": "Guidance & Education", "description": "Practical guidance on monitoring impersonation accounts, keeping public profiles accurate, and documenting harmful public content." },
+        { "number": 46, "name": "Personal Privacy Improvement Consultation", "type": "Guidance & Education", "description": "Guided consultation helping the client minimise oversharing, tighten tracker controls, and separate public vs private contact channels." },
+        { "number": 47, "name": "Public Website Information Review", "type": "Public-Info Research", "description": "Review of publicly visible site information such as contact pages, legal notices, public metadata, and exposed administrative clues." },
+        { "number": 48, "name": "Personal Digital Safety Assessment", "type": "Technical Assessment", "description": "Holistic entry-level review of the client's primary privacy settings, everyday accounts, and digital exposure habits with clear next steps." }
+      ]
+    },
+    {
+      "categoryNumber": 4,
+      "name": "Cybercrime Victim Assistance",
+      "shortLabel": "Victim Assistance",
+      "services": [
+        { "number": 49, "name": "Initial Cybercrime Consultation", "type": "Guidance & Education", "description": "Initial orientation discussion helping victims understand immediate containment steps and available official reporting avenues." },
+        { "number": 50, "name": "Online Scam Incident Documentation", "type": "Documentation & Guidance", "description": "Structured assistance organising screenshots, transaction references, URLs, and communications into a clear written incident record." },
+        { "number": 51, "name": "Phishing Incident Documentation", "type": "Documentation & Guidance", "description": "Documentation assistance compiling suspicious emails, spoofed domains, links, and timestamps for official reporting or internal review." },
+        { "number": 52, "name": "WhatsApp Account Takeover Recovery Guidance", "type": "Guidance & Education", "description": "Guided walkthrough of official WhatsApp re-verification steps, lockouts, contact alerts, and post-recovery two-step PIN setup; recovery is not guaranteed." },
+        { "number": 53, "name": "Instagram Account Recovery Guidance", "type": "Guidance & Education", "description": "Step-by-step guidance on navigating Instagram's official account recovery flows, email checks, and post-recovery security hardening." },
+        { "number": 54, "name": "Email Account Recovery Guidance", "type": "Guidance & Education", "description": "Guidance on following official provider recovery processes, reviewing forwarding rules, and securing linked accounts; outcomes depend on provider rules." },
+        { "number": 55, "name": "Cyberbullying Reporting Guidance", "type": "Guidance & Education", "description": "Supportive guidance on preserving evidence safely, blocking abusive accounts, and submitting platform or official cybercrime reports." },
+        { "number": 56, "name": "Online Blackmail Safety Guidance", "type": "Guidance & Education", "description": "Calm, structured safety guidance covering non-engagement precautions, evidence preservation, account privacy lockdown, and reporting channels." },
+        { "number": 57, "name": "Fake Profile Reporting Assistance", "type": "Documentation & Guidance", "description": "Assistance gathering impersonation proof URLs and submitting platform impersonation reports cleanly through official forms." },
+        { "number": 58, "name": "Evidence Organisation Guidance", "type": "Documentation & Guidance", "description": "Guidance on arranging timestamps, bank UTR numbers, chat exports, and URLs cleanly before filing an official complaint; not forensic certification." },
+        { "number": 59, "name": "Cybercrime Complaint Preparation Assistance", "type": "Documentation & Guidance", "description": "Help preparing a concise factual chronological summary and supporting index for submission by the victim to official authorities." },
+        { "number": 60, "name": "National Cyber Crime Reporting Portal Guidance", "type": "Guidance & Education", "description": "Guided explanation of how victims can prepare required details and submit complaints themselves on India's official cybercrime.gov.in portal." },
+        { "number": 61, "name": "1930 Financial Fraud Reporting Guidance", "type": "Guidance & Education", "description": "Practical guidance explaining immediate steps victims should take to contact the official 1930 helpline and their bank promptly." },
+        { "number": 62, "name": "Victim Digital Safety Recommendations", "type": "Guidance & Education", "description": "Tailored post-incident safety recommendations to help reduce repeat targeting and secure untouched personal accounts." },
+        { "number": 63, "name": "Post-Incident Account Security Hardening", "type": "Configuration Assistance", "description": "Guided password rotation, session revocation, 2FA activation, and recovery contact verification performed directly with the client." },
+        { "number": 64, "name": "Cyber Incident Timeline Preparation", "type": "Documentation & Guidance", "description": "Preparation of a clear date-and-time sequence of observed events based on client-supplied records for clarity during official reporting." },
+        { "number": 65, "name": "Suspicious Message Documentation", "type": "Documentation & Guidance", "description": "Clean logging of SMS, WhatsApp, Telegram, or email lure messages, sender identifiers, and referenced links for evidentiary reference." },
+        { "number": 66, "name": "Social Media Abuse Reporting Guidance", "type": "Guidance & Education", "description": "Clear instructions for using native platform safety tools, reporting queues, and privacy locks against coordinated online abuse." }
+      ]
+    },
+    {
+      "categoryNumber": 5,
+      "name": "Email and Account Protection",
+      "shortLabel": "Email & Accounts",
+      "services": [
+        { "number": 67, "name": "Gmail Security Review", "type": "Technical Assessment", "description": "Review of Gmail forwarding rules, delegate access, connected third-party apps, recovery settings, and Google account sign-in protections." },
+        { "number": 68, "name": "Outlook Security Review", "type": "Technical Assessment", "description": "Inspection of Microsoft Outlook inbox rules, connected apps, recent sign-in activity settings, and recovery configuration." },
+        { "number": 69, "name": "Recovery Email Configuration Guidance", "type": "Guidance & Education", "description": "Guidance on selecting, securing, and testing reliable secondary recovery emails and backup verification options." },
+        { "number": 70, "name": "Two-Factor Authentication Setup", "type": "Configuration Assistance", "description": "Hands-on setup guidance enabling authenticator apps, security keys, and offline backup codes while the client enters all credentials personally." },
+        { "number": 71, "name": "Password Manager Education", "type": "Guidance & Education", "description": "Practical instruction on choosing, organising, and backing up a reputable password manager to eliminate weak or repeated passwords." },
+        { "number": 72, "name": "Suspicious Login Review", "type": "Technical Assessment", "description": "Guided walkthrough helping the client inspect native account activity logs, unknown device sessions, and alert notifications." },
+        { "number": 73, "name": "Account Recovery Preparation", "type": "Guidance & Education", "description": "Proactive setup of verified recovery contacts, printed backup codes, and ownership documentation before an emergency occurs." },
+        { "number": 74, "name": "Password Reuse Risk Assessment", "type": "Guidance & Education", "description": "Review of account dependency habits to identify high-risk shared passwords and prioritise safe migration to unique credentials." },
+        { "number": 75, "name": "Email Phishing Identification", "type": "Guidance & Education", "description": "Guidance on inspecting display names, Reply-To mismatches, authentication indicators, and deceptive urgency inside suspicious emails." },
+        { "number": 76, "name": "Account Security Checklist Preparation", "type": "Guidance & Education", "description": "Creation of a custom step-by-step checklist covering all critical personal accounts and periodic review intervals." },
+        { "number": 77, "name": "Email Privacy Configuration", "type": "Configuration Assistance", "description": "Configuration assistance for remote image blocking, alias hygiene, spam filtering, and reduced tracking exposure in webmail settings." },
+        { "number": 78, "name": "Email Security Awareness Consultation", "type": "Guidance & Education", "description": "Consultation focused on business or personal email threats, safer attachment practices, and inbox resilience." }
+      ]
+    },
+    {
+      "categoryNumber": 6,
+      "name": "OSINT and Threat Awareness",
+      "shortLabel": "OSINT & Threats",
+      "categoryNote": "All OSINT activities must use lawful, authorised and publicly accessible information.",
+      "services": [
+        { "number": 79, "name": "Public Website Information Research", "type": "Public-Info Research", "description": "Collection and review of publicly accessible website pages, headers, DNS records, and public metadata without intrusive scanning." },
+        { "number": 80, "name": "Public Domain Information Review", "type": "Public-Info Research", "description": "Lawful review of public domain registration records, nameservers, TLS certificates, and SPF/DMARC visibility." },
+        { "number": 81, "name": "Public Email Exposure Research", "type": "Public-Info Research", "description": "Review of where an authorised client email appears publicly across open web sources and public directories." },
+        { "number": 82, "name": "Public Social Media Account Research", "type": "Public-Info Research", "description": "Observation of publicly visible profile details, posted links, and open impersonation indicators using only public sources." },
+        { "number": 83, "name": "Username Footprint Research", "type": "Public-Info Research", "description": "Lawful lookup of publicly visible online registrations matching a specific authorised handle to highlight identity linkage." },
+        { "number": 84, "name": "Public Business Information Assessment", "type": "Public-Info Research", "description": "Review of publicly available company listings, domains, and public-facing trust signals to identify impersonation or exposure gaps." },
+        { "number": 85, "name": "Basic Public Threat Intelligence Research", "type": "Public-Info Research", "description": "Plain-language summary of current publicly reported scam campaigns, phishing themes, and relevant defensive advisories." },
+        { "number": 86, "name": "Suspicious Website Information Collection", "type": "Public-Info Research", "description": "Passive collection of publicly visible domain age, DNS, TLS issuer, and redirect details for a suspicious URL reported by the client." },
+        { "number": 87, "name": "Public Scam Profile Documentation", "type": "Documentation & Guidance", "description": "Structured recording of publicly visible handles, URLs, and public lure patterns of suspected scam profiles for victim reporting." },
+        { "number": 88, "name": "Open-Source Cyber Threat Awareness Reports", "type": "Guidance & Education", "description": "Concise awareness briefings compiled from open-source threat reports tailored to individuals or small teams." },
+        { "number": 89, "name": "Public Digital Information Verification", "type": "Public-Info Research", "description": "Verification of publicly accessible website claims, domain ownership indicators, and open-source context before trusting an entity." },
+        { "number": 90, "name": "Basic Online Reputation Research", "type": "Public-Info Research", "description": "Lawful summary of publicly visible search results, mentions, and open profile accuracy for individuals or small organisations." }
+      ]
+    },
+    {
+      "categoryNumber": 7,
+      "name": "Small-Business Digital Protection",
+      "shortLabel": "Small Business",
+      "services": [
+        { "number": 91, "name": "Small-Business Cybersecurity Awareness", "type": "Guidance & Education", "description": "Tailored security briefing helping founders and small teams understand practical everyday cyber risks and low-cost defences." },
+        { "number": 92, "name": "Employee Phishing Awareness", "type": "Guidance & Education", "description": "Focused awareness session teaching staff how to spot invoice fraud, CEO impersonation, and credential-stealing emails." },
+        { "number": 93, "name": "Business Email Security Guidance", "type": "Guidance & Education", "description": "Clear guidance on enforcing 2FA on work email, basic SPF/DKIM/DMARC concepts, and verifying payment change requests." },
+        { "number": 94, "name": "Password Policy Recommendations", "type": "Guidance & Education", "description": "Practical, readable password and access guidelines for small teams covering length, uniqueness, shared account avoidance, and rotation." },
+        { "number": 95, "name": "Basic Digital Asset Inventory", "type": "Documentation & Guidance", "description": "Collaborative catalogue of a small business's public domains, websites, social handles, and key admin accounts for clear ownership." },
+        { "number": 96, "name": "Social Media Account Security", "type": "Configuration Assistance", "description": "Guided hardening of official business social accounts including role separation, 2FA, and removal of former contributor access." },
+        { "number": 97, "name": "Website Security Awareness Review", "type": "Technical Assessment", "description": "High-level authorised review of HTTPS setup, basic security headers, public metadata, and common configuration hygiene; not penetration testing." },
+        { "number": 98, "name": "Backup and Recovery Awareness", "type": "Guidance & Education", "description": "Guidance on planning routine offline/cloud backups and testing basic restoration steps to reduce ransomware or accidental loss impact." },
+        { "number": 99, "name": "Basic Security Policy Documentation", "type": "Documentation & Guidance", "description": "Drafting clear, foundational acceptable-use and device-hygiene guidelines suited to small teams without enterprise complexity." },
+        { "number": 100, "name": "Cybersecurity Risk Awareness Consultation", "type": "Guidance & Education", "description": "Advisory discussion identifying practical operational vulnerabilities across team tools, communication channels, and workflows." },
+        { "number": 101, "name": "Business Digital Privacy Guidance", "type": "Guidance & Education", "description": "Guidance on minimising unnecessary public staff/contact exposure and configuring clearer website privacy practices." },
+        { "number": 102, "name": "Basic Cybersecurity Training Sessions", "type": "Guidance & Education", "description": "Live introductory training workshop equipping non-technical staff with everyday digital safety habits." }
+      ]
+    },
+    {
+      "categoryNumber": 8,
+      "name": "Additional Digital Safety Services",
+      "shortLabel": "Digital Safety",
+      "services": [
+        { "number": 103, "name": "Secure Social Media Account Setup", "type": "Configuration Assistance", "description": "Guided setup of new social profiles with strong authentication, restricted audience defaults, and safe recovery options." },
+        { "number": 104, "name": "Personal Data Protection Guidance", "type": "Guidance & Education", "description": "Everyday guidance on handling identity scans, documents, and personal records carefully across apps, email, and cloud folders." },
+        { "number": 105, "name": "Safe Cloud Storage Practices", "type": "Guidance & Education", "description": "Guidance on structuring folder permissions, link-expiry controls, and account 2FA for services like Google Drive or OneDrive." },
+        { "number": 106, "name": "Secure File Sharing Guidance", "type": "Guidance & Education", "description": "Practical instruction on avoiding open public links, verifying recipients, and reducing accidental data exposure when sharing files." },
+        { "number": 107, "name": "Two-Step Verification Education", "type": "Guidance & Education", "description": "Clear education comparing SMS OTPs, authenticator apps, passkeys, and backup codes so users pick stronger verification methods." },
+        { "number": 108, "name": "Secure Browser Configuration Guidance", "type": "Configuration Assistance", "description": "Guided review of browser privacy defaults, HTTPS-only settings, update hygiene, and safe extension management." },
+        { "number": 109, "name": "Public Wi-Fi Safety Education", "type": "Guidance & Education", "description": "Awareness guidance on risks at cafes, airports, and hotels alongside practical habits for sensitive logins on untrusted networks." },
+        { "number": 110, "name": "Bluetooth Security Awareness", "type": "Guidance & Education", "description": "Practical guidance on disabling unneeded wireless discovery, managing paired devices, and avoiding unsolicited pairing prompts." },
+        { "number": 111, "name": "Online Identity Theft Prevention", "type": "Guidance & Education", "description": "Preventive habits to safeguard personal identifiers, limit data leaks, and spot unauthorised account creation attempts early." },
+        { "number": 112, "name": "Fake Website Identification Guidance", "type": "Guidance & Education", "description": "Hands-on guidance for checking domain spelling, HTTPS status, age clues, and contact authenticity before entering personal data." },
+        { "number": 113, "name": "Digital Payment Safety Education", "type": "Guidance & Education", "description": "Guidance on safer card, UPI, and wallet habits, transaction alerts, spending limits, and avoiding deceptive payment requests." },
+        { "number": 114, "name": "Personal Cybersecurity Checklist Preparation", "type": "Documentation & Guidance", "description": "Preparation of a personalised, easy-to-follow digital safety checklist mapped to the client's devices and primary online accounts." },
+        { "number": 115, "name": "Family Online Safety Consultation", "type": "Guidance & Education", "description": "Dedicated family advisory session addressing shared device boundaries, scam resilience, and safe communication practices." },
+        { "number": 116, "name": "Digital Safety Guidance for Senior Citizens", "type": "Guidance & Education", "description": "Patient, jargon-free coaching helping senior citizens verify calls, messages, and banking alerts safely and confidently." },
+        { "number": 117, "name": "Cybersecurity Awareness for College Students", "type": "Guidance & Education", "description": "Focused digital hygiene and scam awareness tailored to internships, campus networks, cloud projects, and social accounts." },
+        { "number": 118, "name": "Safe Internet Usage Consultation", "type": "Guidance & Education", "description": "Practical one-on-one consultation addressing everyday browsing, downloads, account safety, and confident online habits." }
+      ]
+    }
+  ],
+  "pricing": {
+    "currency": "INR",
+    "notice": "All figures below are introductory prices in INR. Final scope, timelines, and applicable charges must be confirmed in writing before work begins.",
+    "groups": [
+      {
+        "category": "MOBILE SECURITY",
+        "items": [
+          { "service": "iPhone Security Audit", "price": "₹999" },
+          { "service": "Android Security Audit", "price": "₹799" },
+          { "service": "Basic Mobile Security Guidance", "price": "₹299" },
+          { "service": "Mobile Privacy Assessment", "price": "₹499" },
+          { "service": "New Device Security Setup", "price": "₹499" }
+        ]
+      },
+      {
+        "category": "ACCOUNT SECURITY",
+        "items": [
+          { "service": "WhatsApp Security Audit", "price": "₹500" },
+          { "service": "Instagram Security Review", "price": "₹399" },
+          { "service": "Facebook Security Review", "price": "₹399" },
+          { "service": "Email Security Review", "price": "₹499" },
+          { "service": "Multi-Account Security Assessment", "price": "₹999" }
+        ]
+      },
+      {
+        "category": "CYBERSECURITY AWARENESS",
+        "items": [
+          { "service": "Personal Cybersecurity Consultation", "price": "₹199" },
+          { "service": "Phishing Awareness Session", "price": "₹299" },
+          { "service": "Digital Safety Consultation", "price": "₹199" },
+          { "service": "Cybersecurity Fundamentals Guidance", "price": "₹299" },
+          { "service": "Student Cybersecurity Guidance", "price": "₹149" }
+        ]
+      },
+      {
+        "category": "DIGITAL PRIVACY",
+        "items": [
+          { "service": "Personal Digital Footprint Review", "price": "₹499" },
+          { "service": "Social Media Privacy Review", "price": "₹399" },
+          { "service": "Public Exposure Assessment", "price": "₹799" },
+          { "service": "Small-Business Digital Privacy Review", "price": "₹999" }
+        ]
+      },
+      {
+        "category": "CYBERCRIME ASSISTANCE",
+        "items": [
+          { "service": "Initial Incident Consultation", "price": "FREE" },
+          { "service": "Scam Documentation Assistance", "price": "₹499" },
+          { "service": "Cybercrime Reporting Guidance", "price": "₹299" },
+          { "service": "Account Recovery Guidance", "price": "₹499" },
+          { "service": "Extended Incident Response Assistance", "price": "₹999 onwards" }
+        ]
+      }
+    ]
+  },
+  "packages": [
+    {
+      "code": "PACKAGE 01",
+      "name": "DIGITAL SAFETY BASIC",
+      "price": "₹299",
+      "items": [
+        "Basic digital safety consultation.",
+        "Scam prevention guidance.",
+        "Password security education.",
+        "Personal security checklist."
+      ]
+    },
+    {
+      "code": "PACKAGE 02",
+      "name": "ACCOUNT SECURITY",
+      "price": "₹999",
+      "items": [
+        "WhatsApp security review.",
+        "One social media account review.",
+        "Email security review.",
+        "Two-factor authentication guidance.",
+        "Account security recommendations."
+      ]
+    },
+    {
+      "code": "PACKAGE 03",
+      "name": "MOBILE PROTECTION",
+      "price": "₹1,499",
+      "items": [
+        "iPhone OR Android security assessment.",
+        "Privacy and permissions review.",
+        "Account protection guidance.",
+        "Supported security application review.",
+        "Individual security report."
+      ]
+    },
+    {
+      "code": "PACKAGE 04",
+      "name": "DIGITAL PRIVACY PLUS",
+      "price": "₹1,499",
+      "items": [
+        "Public digital footprint assessment.",
+        "Social media privacy review.",
+        "Email security review.",
+        "Personal exposure recommendations."
+      ]
+    },
+    {
+      "code": "PACKAGE 05",
+      "name": "CYBER INCIDENT ASSISTANCE",
+      "price": "₹999 onwards",
+      "items": [
+        "Incident assessment.",
+        "Evidence organisation guidance.",
+        "Account security guidance.",
+        "Cybercrime reporting assistance.",
+        "Written incident summary."
+      ]
+    }
+  ],
+  "deliverables": [
+    "Individual Security Assessment Report.",
+    "Mobile Security Checklist.",
+    "Account Protection Checklist.",
+    "Digital Privacy Recommendations.",
+    "Cybersecurity Awareness Guide.",
+    "Scam Prevention Handbook.",
+    "Incident Documentation Report.",
+    "Evidence Inventory Template.",
+    "Account Recovery Guidance.",
+    "Follow-Up Security Recommendations."
+  ],
+  "requestProcess": {
+    "notice": "Submitting an enquiry does not automatically mean a service request has been accepted. Acceptance is confirmed only after scope review and written agreement.",
+    "steps": [
+      "Visitor selects a service.",
+      "Visitor reads the service description and limitations.",
+      "Visitor submits an enquiry.",
+      "PXTDARVENA reviews the request.",
+      "Scope, price and authorisation are agreed.",
+      "Work is performed within the agreed scope.",
+      "Applicable deliverables are provided.",
+      "Service is closed after completion."
+    ]
+  },
+  "conditions": [
+    "Written client authorisation is required before device or account assessments.",
+    "Clients personally enter their own passwords and OTPs.",
+    "Client information must remain confidential.",
+    "Only lawful and authorised activities are performed.",
+    "No unauthorised access, exploitation or surveillance is permitted.",
+    "Security assessments have defined technical limitations.",
+    "No absolute protection or guaranteed recovery is promised.",
+    "Complex forensic examinations are referred to qualified specialists.",
+    "Additional work outside the agreed scope may require separate charges.",
+    "Service charges and deliverables must be agreed before starting."
+  ],
+  "notOffered": {
+    "items": [
+      "Guaranteed spyware detection or removal.",
+      "Guaranteed account or financial recovery.",
+      "Advanced iPhone malware investigation.",
+      "Professional forensic certification.",
+      "Unauthorised penetration testing.",
+      "Malware reverse engineering.",
+      "Private-account intrusion.",
+      "Password cracking.",
+      "Covert surveillance.",
+      "Unauthorised device access.",
+      "Guaranteed criminal identification.",
+      "Government-authorised cybercrime investigations."
+    ],
+    "note": "Advanced services may be introduced only after obtaining the necessary expertise, tools and authorisations."
+  },
+  "disclaimer": [
+    "PXTDARVENA is an independent cybersecurity service initiative operated by PXT SEC26 | Elliot.",
+    "It is not an official government agency, police department, Apple-authorised service provider or CERT-In-empanelled organisation.",
+    "All services are performed within the practitioner's competence and the client's written authorisation.",
+    "Cybersecurity assessments cannot guarantee complete protection against every possible cyber threat."
+  ]
+}

@@ -105,7 +105,7 @@ export default function ShieldVisual() {
         <circle cx="94" cy="278" r="4" fill="#DC2626" filter="url(#crimsonBloom)" />
       </svg>
 
-      {/* Center Luminous PXTDARVENA 3D Shield Sculpture */}
+      {/* Center Luminous PXTDARVENA Official Emblem */}
       <div
         className="animate-hud-pulse"
         style={{
@@ -114,7 +114,7 @@ export default function ShieldVisual() {
           display: 'flex',
           flexDirection: 'column',
           alignItems: 'center',
-          width: 'clamp(210px, 46vw, 310px)',
+          width: 'clamp(225px, 46vw, 330px)',
           transform: 'translateY(-10px)'
         }}
       >
@@ -122,7 +122,7 @@ export default function ShieldVisual() {
           <source srcSet="/pxtdarvena-logo.webp" type="image/webp" />
           <img
             src="/pxtdarvena-logo.png"
-            alt="PXTDARVENA 3D Cyber Defense Shield"
+            alt="PXTDARVENA Official Emblem — PXT SEC26 · XTRACY"
             width={512}
             height={512}
             loading="eager"
@@ -131,8 +131,9 @@ export default function ShieldVisual() {
               width: '100%',
               height: 'auto',
               display: 'block',
+              objectFit: 'contain',
               borderRadius: '50%',
-              filter: 'drop-shadow(0 0 32px rgba(249, 115, 22, 0.45)) drop-shadow(0 0 18px rgba(6, 182, 212, 0.28))'
+              filter: 'drop-shadow(0 0 28px rgba(239, 68, 68, 0.45)) drop-shadow(0 0 16px rgba(6, 182, 212, 0.28))'
             }}
           />
         </picture>
