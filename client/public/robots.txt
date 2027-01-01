@@ -10,4 +10,4 @@ Disallow: /history
 Disallow: /login
 Disallow: /register
 
-Sitemap: https://pxt-darvena.vercel.app/sitemap.xml
+Sitemap: https://pxtdarvena.vercel.app/sitemap.xml

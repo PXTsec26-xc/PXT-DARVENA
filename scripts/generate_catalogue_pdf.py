@@ -141,7 +141,7 @@ class NumberedCanvas(pdfcanvas.Canvas):
         self.drawRightString(width - 15 * mm, height - 10.2 * mm, 'PXT SEC26 | ELLIOT · PROJECT: XTRACY')
         self.setFillColor(TEXT_MUTED)
         self.setFont('PXT-Sans', 7.2)
-        self.drawRightString(width - 15 * mm, height - 14.2 * mm, 'https://pxt-darvena.vercel.app/')
+        self.drawRightString(width - 15 * mm, height - 14.2 * mm, 'https://pxtdarvena.vercel.app/')
 
         # Running footer bar
         self.setFillColor(BG_NAVY_DEEP)
@@ -763,8 +763,8 @@ def generate_pdf():
             [Paragraph('Official Organisation', styles['tbl_name']), Paragraph('PXTDARVENA', styles['tbl_desc'])],
             [Paragraph('Founder &amp; Operator', styles['tbl_name']), Paragraph('PXT SEC26 | ELLIOT', styles['tbl_desc'])],
             [Paragraph('Project Identifier', styles['tbl_name']), Paragraph('Project: XTRACY', styles['tbl_desc'])],
-            [Paragraph('Official Website', styles['tbl_name']), Paragraph('https://pxt-darvena.vercel.app/', styles['tbl_desc'])],
-            [Paragraph('Enquiries &amp; Contact Page', styles['tbl_name']), Paragraph('https://pxt-darvena.vercel.app/contact', styles['tbl_desc'])],
+            [Paragraph('Official Website', styles['tbl_name']), Paragraph('https://pxtdarvena.vercel.app/', styles['tbl_desc'])],
+            [Paragraph('Enquiries &amp; Contact Page', styles['tbl_name']), Paragraph('https://pxtdarvena.vercel.app/contact', styles['tbl_desc'])],
             [Paragraph('Document Version &amp; Date', styles['tbl_name']), Paragraph(f"Edition {meta['edition']} · Version {meta.get('version', '2027.1')} · Published {meta.get('publishedDate', 'January 2027')}", styles['tbl_desc'])],
             [Paragraph('Mission &amp; Motto', styles['tbl_name']), Paragraph('Building a Safer Digital Future. · PXTDARVENA — THINK BEYOND TECHNOLOGY.', styles['tbl_desc'])],
         ],

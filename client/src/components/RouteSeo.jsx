@@ -1,7 +1,7 @@
 import { useEffect } from 'react';
 import { useLocation } from 'react-router-dom';
 
-const CANONICAL_ORIGIN = 'https://pxt-darvena.vercel.app';
+const CANONICAL_ORIGIN = 'https://pxtdarvena.vercel.app';
 
 const ROUTE_META = {
   '/': {
