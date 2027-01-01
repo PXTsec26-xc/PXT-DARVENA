@@ -169,12 +169,32 @@ app.use('/api/user', noStorePrivateCache, userRoutes);
 // Health Check & Diagnostic Inspection
 app.get('/api/health', async (req, res) => {
   res.setHeader('Cache-Control', 'no-store');
-  const dbHealth = db.checkHealth ? await db.checkHealth() : { connected: true, status: 'ONLINE' };
+  let dbHealth;
+  try {
+    dbHealth = db.checkHealth
+      ? await db.checkHealth()
+      : { connected: true, initialized: true, provider: db.engineLabel || 'Configured', persistent: Boolean(db.persistent), status: 'HEALTHY' };
+  } catch (err) {
+    console.error('[PXTDARVENA Health Route Error]', req.requestId, sanitizeErrorMessage(err));
+    dbHealth = {
+      connected: false,
+      initialized: false,
+      mode: db.mode || 'unknown',
+      provider: db.engineLabel || 'Unknown',
+      persistent: Boolean(db.persistent),
+      errorCode: 'DATABASE_HEALTH_CHECK_ERROR',
+      status: 'UNHEALTHY'
+    };
+  }
   const statusCode = dbHealth.connected ? 200 : 503;
   res.status(statusCode).json({
-    success: dbHealth.connected,
+    success: Boolean(dbHealth.connected),
     requestId: req.requestId,
     status: dbHealth.connected ? 'PXTDARVENA Core Engine Online' : 'PXTDARVENA Database Unhealthy',
+    api: {
+      available: true,
+      status: 'ONLINE'
+    },
     brand: 'PXTDARVENA',
     attribution: 'PXT sec26',
     provider: 'Provided by Elliot PXT',

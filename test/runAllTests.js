@@ -1181,9 +1181,58 @@ async function main() {
       assert.strictEqual(data.brand, 'PXTDARVENA');
       assert.strictEqual(data.attribution, 'PXT sec26');
       assert.strictEqual(data.provider, 'Provided by Elliot PXT');
+      assert.deepStrictEqual(data.api, { available: true, status: 'ONLINE' });
+      assert.strictEqual(data.database.connected, true);
+      assert.strictEqual(data.database.initialized, true);
+      assert.ok(data.database.provider);
+      assert.strictEqual(typeof data.database.persistent, 'boolean');
       assert.ok(res.headers.get('content-security-policy').includes("script-src 'self'"));
       assert.strictEqual(res.headers.get('cross-origin-resource-policy'), 'same-origin');
       assert.ok((res.headers.get('cache-control') || '').includes('no-store'));
+    });
+
+    await runAsyncTest('GET /api/health returns 503 UNHEALTHY safely when Vercel DB env is unconfigured', async () => {
+      const healthProbeScript = [
+        "const http = require('http');",
+        "const app = require('./server/index');",
+        "const srv = http.createServer(app);",
+        "srv.listen(0, '127.0.0.1', () => {",
+        "  http.get(`http://127.0.0.1:${srv.address().port}/api/health`, (res) => {",
+        "    let raw = '';",
+        "    res.on('data', (c) => { raw += c; });",
+        "    res.on('end', () => {",
+        "      console.log(JSON.stringify({ status: res.statusCode, body: JSON.parse(raw) }));",
+        "      srv.close();",
+        "    });",
+        "  });",
+        "});"
+      ].join(' ');
+      const r = spawnSync(process.execPath, ['-e', healthProbeScript], {
+        cwd: path.join(__dirname, '..'),
+        env: {
+          ...process.env,
+          VERCEL: '1',
+          VERCEL_ENV: 'production',
+          NODE_ENV: 'production',
+          JWT_SECRET: 'test_runtime_jwt_secret_at_least_32_characters_long',
+          TURSO_DATABASE_URL: '',
+          TURSO_AUTH_TOKEN: ''
+        },
+        encoding: 'utf8'
+      });
+      assert.strictEqual(r.status, 0, r.stderr);
+      const jsonLine = r.stdout.trim().split(/\r?\n/).filter(l => l.startsWith('{')).pop();
+      const parsed = JSON.parse(jsonLine);
+      assert.strictEqual(parsed.status, 503);
+      assert.strictEqual(parsed.body.success, false);
+      assert.strictEqual(parsed.body.api.available, true);
+      assert.strictEqual(parsed.body.database.connected, false);
+      assert.strictEqual(parsed.body.database.initialized, false);
+      assert.strictEqual(parsed.body.database.mode, 'unconfigured');
+      assert.strictEqual(parsed.body.database.persistent, false);
+      assert.strictEqual(parsed.body.database.status, 'UNHEALTHY');
+      assert.strictEqual(parsed.body.database.errorCode, 'DATABASE_UNCONFIGURED');
+      assert.ok(parsed.body.database.provider);
     });
 
     await runAsyncTest('GET /api/does-not-exist returns structured JSON 404 (not HTML)', async () => {

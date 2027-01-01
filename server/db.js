@@ -296,9 +296,25 @@ if (adapter.mode === 'sqlite') {
 }
 
 async function checkHealth() {
+  let initialized = false;
   try {
     await ensureReady();
+    initialized = true;
     const ping = await adapter.get('SELECT 1 as alive');
+    const isConnected = Boolean(ping && ping.alive === 1);
+    if (!isConnected) {
+      return {
+        connected: false,
+        initialized,
+        mode: adapter.mode,
+        provider: adapter.engineLabel,
+        engine: adapter.engineLabel,
+        persistent: adapter.persistent,
+        errorCode: 'DATABASE_PING_FAILED',
+        status: 'UNHEALTHY'
+      };
+    }
+
     const tableRows = await adapter.all(
       "SELECT name FROM sqlite_master WHERE type='table' AND name NOT LIKE 'sqlite_%'"
     );
@@ -314,8 +330,10 @@ async function checkHealth() {
     }
 
     return {
-      connected: !!(ping && ping.alive === 1),
+      connected: true,
+      initialized: true,
       mode: adapter.mode,
+      provider: adapter.engineLabel,
       engine: adapter.engineLabel,
       persistent: adapter.persistent,
       journalMode,
@@ -326,10 +344,17 @@ async function checkHealth() {
     };
   } catch (err) {
     console.error('[PXTDARVENA DB Health Error]', sanitizeErrorMessage(err));
+    const errorCode = adapter.mode === 'unconfigured'
+      ? 'DATABASE_UNCONFIGURED'
+      : (initialized ? 'DATABASE_CONNECTION_FAILED' : 'DATABASE_INITIALIZATION_FAILED');
     return {
       connected: false,
+      initialized,
       mode: adapter.mode,
+      provider: adapter.engineLabel,
+      engine: adapter.engineLabel,
       persistent: adapter.persistent,
+      errorCode,
       status: 'UNHEALTHY'
     };
   }
