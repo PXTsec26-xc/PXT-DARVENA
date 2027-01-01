@@ -1,22 +1,46 @@
-import React, { useState } from 'react';
-import { Link } from 'react-router-dom';
+import React, { useState, useEffect } from 'react';
+import { Link, useLocation } from 'react-router-dom';
 import { ShieldCheck, Copy, Check, Send, ShieldAlert, Award, Code2, ArrowRight } from 'lucide-react';
 
 export default function ContactPage() {
+  const location = useLocation();
   const [selectedCategory, setSelectedCategory] = useState('General Inquiry');
   const [formData, setFormData] = useState({ name: '', email: '', subject: '', message: '' });
   const [copied, setCopied] = useState(false);
   const [submittedStatus, setSubmittedStatus] = useState(null);
 
-  const officialAttribution = 'PXTDARVENA · PXT sec26 · Provided by Elliot PXT';
+  const officialAttribution = 'PXTDARVENA · PXT SEC26 | ELLIOT';
 
   const categories = [
+    'Service Enquiry',
+    'Website Development Enquiry',
     'General Inquiry',
     'Technical Support',
     'Security Vulnerability Report',
-    'Tool Feedback',
-    'Partnership / Collaboration'
+    'Tool Feedback'
   ];
+
+  useEffect(() => {
+    const params = new URLSearchParams(location.search);
+    const serviceNum = params.get('service');
+    const serviceName = params.get('name');
+    const serviceCat = params.get('category');
+    if (serviceName) {
+      setSelectedCategory('Service Enquiry');
+      setFormData((prev) => ({
+        ...prev,
+        subject: serviceNum
+          ? `Service Enquiry #${serviceNum}: ${serviceName}`
+          : `Service Enquiry: ${serviceName}`,
+        message: prev.message || [
+          `Requested Service: ${serviceNum ? `#${serviceNum} — ` : ''}${serviceName}`,
+          serviceCat ? `Category: ${serviceCat}` : null,
+          'Preferred Scope / Context:',
+          '(Please describe your goal. Do not share passwords, OTPs, or sensitive credentials.)'
+        ].filter(Boolean).join('\n')
+      }));
+    }
+  }, [location.search]);
 
   const handleCopyAttribution = async () => {
     try {

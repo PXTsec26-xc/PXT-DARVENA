@@ -141,7 +141,7 @@ class NumberedCanvas(pdfcanvas.Canvas):
         self.drawRightString(width - 15 * mm, height - 10.2 * mm, 'PXT SEC26 | ELLIOT · PROJECT: XTRACY')
         self.setFillColor(TEXT_MUTED)
         self.setFont('PXT-Sans', 7.2)
-        self.drawRightString(width - 15 * mm, height - 14.2 * mm, 'https://pxtdarvena.vercel.app')
+        self.drawRightString(width - 15 * mm, height - 14.2 * mm, 'https://pxt-darvena.vercel.app/')
 
         # Running footer bar
         self.setFillColor(BG_NAVY_DEEP)
@@ -423,8 +423,8 @@ def generate_pdf():
     story.append(Paragraph('OFFICIAL CYBERSECURITY SERVICE CATALOGUE', styles['cover_title']))
     story.append(Paragraph('Independent Cybersecurity &amp; Digital Protection Services.', styles['cover_sub']))
     story.append(Spacer(1, 4 * mm))
-    story.append(Paragraph(meta['tagline'], styles['cover_tagline']))
-    story.append(Paragraph(meta['mission'], styles['cover_sub']))
+    story.append(Paragraph(meta.get('protectionTagline', meta['tagline']), styles['cover_tagline']))
+    story.append(Paragraph(f"{meta['mission']}  ·  {meta['tagline']}", styles['cover_sub']))
     story.append(Spacer(1, 10 * mm))
 
     meta_grid = Table(
@@ -437,7 +437,7 @@ def generate_pdf():
             [
                 Paragraph(meta['founder'], styles['cover_meta_val']),
                 Paragraph(f"Project: {meta['project']}", styles['cover_meta_val']),
-                Paragraph(f"Document edition: {meta['edition']}", styles['cover_meta_val']),
+                Paragraph(f"v{meta.get('version', '2027.1')} · {meta.get('publishedDate', 'January 2027')}", styles['cover_meta_val']),
             ],
         ],
         colWidths=[60 * mm, 60 * mm, 60 * mm],
@@ -531,14 +531,16 @@ def generate_pdf():
     story.append(Paragraph(data['websiteDevelopment']['summary'], styles['body']))
     web_rows = [[
         Paragraph('Capability', styles['tbl_head']),
+        Paragraph('Availability', styles['tbl_head']),
         Paragraph('Scope Summary', styles['tbl_head']),
     ]]
     for idx, cap in enumerate(data['websiteDevelopment']['capabilities'], start=1):
         web_rows.append([
             Paragraph(f"{idx}. {cap['title']}", styles['tbl_name']),
+            Paragraph(cap.get('status', 'Available'), styles['tbl_type']),
             Paragraph(cap['detail'], styles['tbl_desc']),
         ])
-    web_tbl = Table(web_rows, colWidths=[68 * mm, 112 * mm], repeatRows=1)
+    web_tbl = Table(web_rows, colWidths=[60 * mm, 28 * mm, 92 * mm], repeatRows=1)
     web_style = [
         ('BACKGROUND', (0, 0), (-1, 0), BG_NAVY_PANEL),
         ('BOX', (0, 0), (-1, -1), 0.7, BORDER_SILVER),
@@ -761,8 +763,9 @@ def generate_pdf():
             [Paragraph('Official Organisation', styles['tbl_name']), Paragraph('PXTDARVENA', styles['tbl_desc'])],
             [Paragraph('Founder &amp; Operator', styles['tbl_name']), Paragraph('PXT SEC26 | ELLIOT', styles['tbl_desc'])],
             [Paragraph('Project Identifier', styles['tbl_name']), Paragraph('Project: XTRACY', styles['tbl_desc'])],
-            [Paragraph('Official Website', styles['tbl_name']), Paragraph('https://pxtdarvena.vercel.app', styles['tbl_desc'])],
-            [Paragraph('Enquiries &amp; Contact Page', styles['tbl_name']), Paragraph('https://pxtdarvena.vercel.app/contact', styles['tbl_desc'])],
+            [Paragraph('Official Website', styles['tbl_name']), Paragraph('https://pxt-darvena.vercel.app/', styles['tbl_desc'])],
+            [Paragraph('Enquiries &amp; Contact Page', styles['tbl_name']), Paragraph('https://pxt-darvena.vercel.app/contact', styles['tbl_desc'])],
+            [Paragraph('Document Version &amp; Date', styles['tbl_name']), Paragraph(f"Edition {meta['edition']} · Version {meta.get('version', '2027.1')} · Published {meta.get('publishedDate', 'January 2027')}", styles['tbl_desc'])],
             [Paragraph('Mission &amp; Motto', styles['tbl_name']), Paragraph('Building a Safer Digital Future. · PXTDARVENA — THINK BEYOND TECHNOLOGY.', styles['tbl_desc'])],
         ],
         colWidths=[58 * mm, 122 * mm],

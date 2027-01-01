@@ -6,10 +6,13 @@
     "founderSubtitle": "Independent Cybersecurity Researcher and Website Developer.",
     "project": "XTRACY",
     "mission": "Building a Safer Digital Future.",
-    "tagline": "Protect Your Identity. Secure Your Digital Life.",
+    "tagline": "THINK BEYOND TECHNOLOGY.",
+    "protectionTagline": "Protect Your Identity. Secure Your Digital Life.",
     "motto": "PXTDARVENA — THINK BEYOND TECHNOLOGY.",
-    "website": "https://pxtdarvena.vercel.app",
+    "website": "https://pxt-darvena.vercel.app/",
     "edition": "2027",
+    "version": "2027.1",
+    "publishedDate": "January 2027",
     "pdfFilename": "PXTDARVENA_Official_Cybersecurity_Service_Catalogue_2027.pdf",
     "pdfPublicPath": "/documents/PXTDARVENA_Official_Cybersecurity_Service_Catalogue_2027.pdf"
   },
@@ -49,60 +52,83 @@
     "goalStatement": "PXTDARVENA aims to make cybersecurity understandable and accessible while developing practical technology solutions for everyday users and small organisations."
   },
   "websiteDevelopment": {
-    "summary": "Modern, responsive website design, frontend engineering, and foundational security configuration provided by PXT SEC26 | Elliot within clearly documented deliverables.",
-    "scopeNotice": "Each website development project requires an agreed scope, timeline, deliverables and price confirmed in writing before work begins.",
+    "summary": "Professional website design, frontend engineering, supported backend/database integration, and foundational security configuration provided by PXTDARVENA and PXT SEC26 | Elliot within clearly agreed boundaries.",
+    "scopeNotice": "Available capabilities are delivered within an agreed scope, timeline, deliverables and price confirmed in writing before starting. Planned or experimental advanced enterprise features are never misrepresented as active standard offerings, and no fabricated client projects, testimonials, partnerships or certifications are claimed.",
     "capabilities": [
       {
-        "title": "Responsive website development",
+        "title": "Professional website development",
+        "status": "Available",
+        "detail": "Structured informational, portfolio, and organisation sites built for clarity and reliability."
+      },
+      {
+        "title": "Responsive website design",
+        "status": "Available",
         "detail": "Layouts engineered for desktop, tablet, and mobile viewports."
       },
       {
-        "title": "Organisation and business websites",
-        "detail": "Structured informational sites presenting services, teams, and contact channels."
-      },
-      {
-        "title": "Portfolio websites",
-        "detail": "Clean personal and project showcases tailored to the creator's identity."
-      },
-      {
-        "title": "Landing pages",
-        "detail": "Focused single-page presentations with clear calls to action."
-      },
-      {
-        "title": "Website redesign",
-        "detail": "Refreshing existing site structure, typography, and usability while preserving content."
-      },
-      {
         "title": "Frontend development",
-        "detail": "Component-based client interfaces using modern HTML, CSS, JavaScript, and React."
+        "status": "Available",
+        "detail": "Component-based user interfaces built with modern HTML, CSS, JavaScript, and React."
       },
       {
-        "title": "Interactive dashboards",
-        "detail": "Custom client-facing views, filters, status cards, and data workflows."
+        "title": "Backend development where supported",
+        "status": "Available (Scoped)",
+        "detail": "Express/Node.js REST API endpoints and serverless routing within supported project scope."
       },
       {
-        "title": "Contact and enquiry forms",
-        "detail": "Validated user enquiry forms with clear feedback and anti-spam hygiene."
+        "title": "Web application development",
+        "status": "Available (Scoped)",
+        "detail": "Interactive client portals, dashboards, and practical browser-based utilities."
       },
       {
-        "title": "Website deployment",
-        "detail": "Production hosting configuration, build checks, and HTTPS setup."
+        "title": "Website maintenance",
+        "status": "Available",
+        "detail": "Routine content updates, bug fixes, dependency upkeep, and health checks within an agreed scope."
       },
       {
-        "title": "Basic SEO configuration",
-        "detail": "Semantic headings, meta tags, Open Graph tags, robots.txt, and sitemap setup."
-      },
-      {
-        "title": "Website performance improvements",
+        "title": "Website performance optimisation",
+        "status": "Available",
         "detail": "Asset compression, image sizing, bundle hygiene, and caching improvements."
       },
       {
-        "title": "Basic website security configuration",
-        "detail": "Foundational HTTP security headers, form input checks, and dependency hygiene."
+        "title": "Website security awareness",
+        "status": "Available",
+        "detail": "Guidance helping site owners reduce common configuration, phishing, and form-hygiene risks."
       },
       {
-        "title": "Website maintenance within an agreed scope",
-        "detail": "Scheduled content updates, routine bug fixes, and health monitoring as agreed."
+        "title": "Secure authentication implementation",
+        "status": "Available (Scoped)",
+        "detail": "Salted password hashing, JWT validation, and role-based route protection where backend auth is supported."
+      },
+      {
+        "title": "API integration",
+        "status": "Available (Scoped)",
+        "detail": "Connecting supported server-side external APIs with safe error handling and secret isolation."
+      },
+      {
+        "title": "Database integration",
+        "status": "Available (Scoped)",
+        "detail": "Structured SQLite / libSQL (Turso) schema migrations and parameterized queries where supported."
+      },
+      {
+        "title": "Website deployment",
+        "status": "Available",
+        "detail": "Production hosting configuration, build verification, DNS/HTTPS setup, and release checks."
+      },
+      {
+        "title": "Technical troubleshooting",
+        "status": "Available",
+        "detail": "Diagnosing build errors, broken routes, CORS/CSP issues, and environment misconfigurations."
+      },
+      {
+        "title": "Website documentation",
+        "status": "Available",
+        "detail": "Clear README guides, environment templates, architecture summaries, and operational runbooks."
+      },
+      {
+        "title": "Security configuration reviews",
+        "status": "Available",
+        "detail": "Authorised reviews of HTTPS, CSP/HTTP security headers, robots.txt, and basic defensive configuration."
       }
     ]
   },
@@ -452,10 +478,23 @@
     ],
     "note": "Advanced services may be introduced only after obtaining the necessary expertise, tools and authorisations."
   },
+  "servicePriceByNumber": {
+    "1": "₹999",
+    "2": "₹799",
+    "3": "₹500",
+    "4": "₹399",
+    "5": "₹399",
+    "16": "₹499",
+    "36": "₹199",
+    "37": "₹499",
+    "39": "₹399",
+    "49": "FREE",
+    "50": "₹499"
+  },
   "disclaimer": [
-    "PXTDARVENA is an independent cybersecurity service initiative operated by PXT SEC26 | Elliot.",
-    "It is not an official government agency, police department, Apple-authorised service provider or CERT-In-empanelled organisation.",
-    "All services are performed within the practitioner's competence and the client's written authorisation.",
+    "PXTDARVENA is an independent cybersecurity and digital protection initiative operated by PXT SEC26 | Elliot.",
+    "It is not a government agency, police department, Apple-authorised service provider or CERT-In-empanelled organisation.",
+    "All services are provided within the practitioner's competence and the client's written authorisation.",
     "Cybersecurity assessments cannot guarantee complete protection against every possible cyber threat."
   ]
 }

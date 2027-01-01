@@ -6,6 +6,7 @@ import { apiGetCurrentUser, apiLogout, clearStoredToken } from './utils/api';
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
 import XCoreCommandModal from './components/XCoreCommandModal';
+import RouteSeo from './components/RouteSeo';
 
 import LandingPage from './pages/LandingPage';
 import LoginPage from './pages/LoginPage';
@@ -84,6 +85,7 @@ export default function App() {
   return (
     <ThemeProvider>
       <Router>
+        <RouteSeo />
         <div style={{ display: 'flex', flexDirection: 'column', minHeight: '100vh', backgroundColor: 'var(--bg-main)', color: 'var(--text-main)', transition: 'background-color 0.25s ease, color 0.25s ease' }}>
           <Navbar user={user} onLogout={handleLogout} />
 

@@ -122,7 +122,7 @@ export default function OfficialCatalogueSection() {
               </p>
 
               <p style={{ fontSize: '0.86rem', color: 'var(--text-muted)', lineHeight: 1.55, margin: 0 }}>
-                {catalogue.overview.summary} <strong style={{ color: 'var(--text-contrast)' }}>{catalogue.meta.tagline}</strong> {catalogue.meta.mission}
+                {catalogue.overview.summary} <strong style={{ color: 'var(--text-contrast)' }}>{catalogue.meta.protectionTagline}</strong> {catalogue.meta.mission}
               </p>
             </div>
 
@@ -180,7 +180,7 @@ export default function OfficialCatalogueSection() {
                 className="btn-blue-gradient"
                 style={{ padding: '0.68rem 1.25rem', fontSize: '0.86rem', flex: '1 1 160px' }}
               >
-                <Download size={16} /> Download PDF
+                <Download size={16} /> Download Official PDF
               </a>
               <a
                 href={catalogue.meta.pdfPublicPath}
@@ -189,7 +189,7 @@ export default function OfficialCatalogueSection() {
                 className="btn-outline-electric"
                 style={{ padding: '0.68rem 1.25rem', fontSize: '0.86rem', flex: '1 1 160px' }}
               >
-                <ExternalLink size={16} /> View PDF Online
+                <ExternalLink size={16} /> View Catalogue Online
               </a>
             </div>
           </div>
@@ -377,43 +377,67 @@ export default function OfficialCatalogueSection() {
                     gap: '0.65rem'
                   }}
                 >
-                  {cat.services.map((svc) => (
-                    <div
-                      key={svc.number}
-                      style={{
-                        padding: '0.82rem 0.95rem',
-                        borderRadius: '14px',
-                        border: '1px solid var(--border-subtle)',
-                        backgroundColor: 'rgba(255, 255, 255, 0.025)',
-                        display: 'flex',
-                        flexDirection: 'column',
-                        gap: '0.42rem'
-                      }}
-                    >
-                      <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '0.5rem' }}>
-                        <span style={{ fontSize: '0.73rem', fontFamily: 'var(--font-mono)', color: 'var(--cyan)', fontWeight: 700 }}>
-                          #{svc.number}
-                        </span>
-                        <span
-                          style={{
-                            ...typeBadgeStyle(svc.type),
-                            fontSize: '0.66rem',
-                            fontWeight: 600,
-                            padding: '0.16rem 0.5rem',
-                            borderRadius: '999px'
-                          }}
-                        >
-                          {svc.type}
-                        </span>
+                  {cat.services.map((svc) => {
+                    const priceMap = catalogue.servicePriceByNumber || {};
+                    const exactPrice = priceMap[String(svc.number)];
+                    const enquiryUrl = `/contact?service=${svc.number}&name=${encodeURIComponent(svc.name)}&category=${encodeURIComponent(cat.name)}`;
+                    return (
+                      <div
+                        key={svc.number}
+                        style={{
+                          padding: '0.88rem 0.95rem',
+                          borderRadius: '14px',
+                          border: '1px solid var(--border-subtle)',
+                          backgroundColor: 'rgba(255, 255, 255, 0.025)',
+                          display: 'flex',
+                          flexDirection: 'column',
+                          gap: '0.45rem'
+                        }}
+                      >
+                        <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '0.45rem', flexWrap: 'wrap' }}>
+                          <span style={{ fontSize: '0.73rem', fontFamily: 'var(--font-mono)', color: 'var(--cyan)', fontWeight: 700 }}>
+                            #{svc.number} · {cat.shortLabel}
+                          </span>
+                          <span
+                            style={{
+                              ...typeBadgeStyle(svc.type),
+                              fontSize: '0.66rem',
+                              fontWeight: 600,
+                              padding: '0.16rem 0.5rem',
+                              borderRadius: '999px'
+                            }}
+                          >
+                            {svc.type}
+                          </span>
+                        </div>
+                        <div style={{ fontSize: '0.89rem', fontWeight: 600, color: 'var(--text-contrast)', lineHeight: 1.3 }}>
+                          {svc.name}
+                        </div>
+                        <p style={{ fontSize: '0.78rem', color: 'var(--text-secondary)', lineHeight: 1.45, margin: 0, flexGrow: 1 }}>
+                          {svc.description}
+                        </p>
+                        <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '0.5rem', marginTop: '0.2rem', paddingTop: '0.42rem', borderTop: '1px solid var(--border-subtle)' }}>
+                          <span style={{ fontSize: '0.75rem', fontFamily: 'var(--font-mono)', color: exactPrice ? 'var(--cyan)' : 'var(--text-muted)', fontWeight: exactPrice ? 700 : 500 }}>
+                            {exactPrice ? `Intro Price: ${exactPrice}` : 'Scope Confirmed'}
+                          </span>
+                          <Link
+                            to={enquiryUrl}
+                            style={{
+                              fontSize: '0.75rem',
+                              fontWeight: 600,
+                              color: '#FCA5A5',
+                              textDecoration: 'none',
+                              display: 'inline-flex',
+                              alignItems: 'center',
+                              gap: '0.25rem'
+                            }}
+                          >
+                            Enquire <ArrowRight size={12} />
+                          </Link>
+                        </div>
                       </div>
-                      <div style={{ fontSize: '0.88rem', fontWeight: 600, color: 'var(--text-contrast)', lineHeight: 1.3 }}>
-                        {svc.name}
-                      </div>
-                      <p style={{ fontSize: '0.78rem', color: 'var(--text-secondary)', lineHeight: 1.45, margin: 0 }}>
-                        {svc.description}
-                      </p>
-                    </div>
-                  ))}
+                    );
+                  })}
                 </div>
               </div>
             ))}

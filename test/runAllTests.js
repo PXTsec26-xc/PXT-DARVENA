@@ -1940,6 +1940,21 @@ async function main() {
         const assetRes = await fetch(`${baseUrl}${assetPath}`);
         assert.strictEqual(assetRes.status, 200, `Expected 200 for ${assetPath}`);
       }
+
+      const sitemapRes = await fetch(`${baseUrl}/sitemap.xml`);
+      assert.strictEqual(sitemapRes.status, 200);
+      assert.ok((sitemapRes.headers.get('content-type') || '').includes('xml'));
+      const sitemapXml = await sitemapRes.text();
+      assert.ok(sitemapXml.includes('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'));
+      assert.ok(sitemapXml.includes('https://pxt-darvena.vercel.app/'));
+      assert.ok(!sitemapXml.includes('https://pxtdarvena.vercel.app'));
+      assert.ok(!sitemapXml.includes('/admin') && !sitemapXml.includes('/dashboard'));
+
+      const robotsRes = await fetch(`${baseUrl}/robots.txt`);
+      assert.strictEqual(robotsRes.status, 200);
+      const robotsTxt = await robotsRes.text();
+      assert.ok(robotsTxt.includes('Sitemap: https://pxt-darvena.vercel.app/sitemap.xml'));
+      assert.ok(!robotsTxt.includes('https://pxtdarvena.vercel.app'));
     });
   } finally {
     server.close();
